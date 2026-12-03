@@ -3,12 +3,12 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 162
+**Total Problems Solved:** 163
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (38.3%): `████████░░░░░░░░░░░░` (62)
-- 🟡 **Medium** (56.2%): `███████████░░░░░░░░░` (91)
-- 🔴 **Hard** (5.6%): `█░░░░░░░░░░░░░░░░░░░` (9)
+- 🟢 **Easy** (38.0%): `████████░░░░░░░░░░░░` (62)
+- 🟡 **Medium** (56.4%): `███████████░░░░░░░░░` (92)
+- 🔴 **Hard** (5.5%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
 
@@ -20,7 +20,7 @@
 | **Binary Search** | 15 | 1 | 11 | 3 |
 | **Backtracking** | 13 | 0 | 10 | 3 |
 | **String** | 12 | 6 | 6 | 0 |
-| **Bit Manipulation** | 10 | 9 | 1 | 0 |
+| **Bit Manipulation** | 11 | 9 | 2 | 0 |
 | **Other** | 7 | 5 | 2 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
@@ -134,6 +134,7 @@
 | 342 | [Power of Four](https://leetcode.com/problems/power-of-four/) | 🟢 Easy | Bit Manipulation | 2026-11-08 | [Code & Doc](./Bit%20Manipulation/342_power_of_four) |
 | 344 | [Reverse String](https://leetcode.com/problems/reverse-string/) | 🟢 Easy | Two Pointers | 2026-09-25 | [Code & Doc](./Two%20Pointers/344_reverse_string) |
 | 349 | Intersection of Two Arrays | 🟢 Easy | HashMaps | 2026-08-05 | [Code & Doc](./HashMaps/349_intersection_of_two_arrays) |
+| 371 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/) | 🟡 Medium | Bit Manipulation | 2026-12-03 | [Code & Doc](./Bit%20Manipulation/371_sum_of_two_integers) |
 | 383 | [Ransom Note](https://leetcode.com/problems/ransom-note/) | 🟢 Easy | HashMaps | 2026-07-16 | [Code & Doc](./HashMaps/383_ransom_note) |
 | 387 | [First Unique Character in a String](https://leetcode.com/problems/first-unique-character-in-a-string/) | 🟢 Easy | HashMaps | 2026-07-16 | [Code & Doc](./HashMaps/387_first_unique_character_in_a_string) |
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | 🔴 Hard | Binary Search | 2026-09-07 | [Code & Doc](./Binary%20Search/410_split_array_largest_sum) |

@@ -1,8 +1,8 @@
 const dsaData = {
-  "total": 162,
+  "total": 163,
   "difficulty": {
     "Easy": 62,
-    "Medium": 91,
+    "Medium": 92,
     "Hard": 9,
     "Unknown": 0
   },
@@ -78,9 +78,9 @@ const dsaData = {
       "Unknown": 0
     },
     "Bit Manipulation": {
-      "Total": 10,
+      "Total": 11,
       "Easy": 9,
-      "Medium": 1,
+      "Medium": 2,
       "Hard": 0,
       "Unknown": 0
     },
@@ -102,7 +102,7 @@ const dsaData = {
   "topic_stats": {
     "Array": 66,
     "Linked List": 36,
-    "Math": 22,
+    "Math": 23,
     "Recursion": 13,
     "Hash Table": 39,
     "String": 31,
@@ -125,7 +125,7 @@ const dsaData = {
     "Dancing Links": 1,
     "Simulation": 5,
     "Quicksort": 1,
-    "Bit Manipulation": 14,
+    "Bit Manipulation": 15,
     "Depth-First Search": 7,
     "Tree": 5,
     "Breadth-First Search": 4,
@@ -1652,6 +1652,21 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\HashMaps\\349_intersection_of_two_arrays",
       "rel_folder": "HashMaps/349_intersection_of_two_arrays",
       "encoded_folder": "HashMaps/349_intersection_of_two_arrays"
+    },
+    {
+      "num": "371",
+      "title": "Sum of Two Integers",
+      "link": "https://leetcode.com/problems/sum-of-two-integers/",
+      "difficulty": "Medium",
+      "category": "Bit Manipulation",
+      "topics": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "date": "2026-12-03",
+      "folder_path": "D:\\projects\\dsa\\Bit Manipulation\\371_sum_of_two_integers",
+      "rel_folder": "Bit Manipulation/371_sum_of_two_integers",
+      "encoded_folder": "Bit%20Manipulation/371_sum_of_two_integers"
     },
     {
       "num": "383",
