@@ -3,18 +3,18 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 159
+**Total Problems Solved:** 162
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (37.7%): `████████░░░░░░░░░░░░` (60)
-- 🟡 **Medium** (56.6%): `███████████░░░░░░░░░` (90)
-- 🔴 **Hard** (5.7%): `█░░░░░░░░░░░░░░░░░░░` (9)
+- 🟢 **Easy** (38.3%): `████████░░░░░░░░░░░░` (62)
+- 🟡 **Medium** (56.2%): `███████████░░░░░░░░░` (91)
+- 🔴 **Hard** (5.6%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
 
 | Topic | Total | 🟢 Easy | 🟡 Medium | 🔴 Hard |
 |---|---|---|---|---|
-| **Arrays** | 34 | 15 | 18 | 1 |
+| **Arrays** | 36 | 16 | 19 | 1 |
 | **Linked List** | 34 | 7 | 26 | 1 |
 | **HashMaps** | 22 | 9 | 12 | 1 |
 | **Binary Search** | 15 | 1 | 11 | 3 |
@@ -24,7 +24,7 @@
 | **Other** | 7 | 5 | 2 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
-| **Math** | 1 | 1 | 0 | 0 |
+| **Math** | 2 | 2 | 0 | 0 |
 | **Two Pointers** | 1 | 1 | 0 | 0 |
 | **Doubly-Linked List** | 1 | 0 | 1 | 0 |
 
@@ -75,6 +75,7 @@
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | Arrays | [Code & Doc](./Arrays/54_spiral_matrix) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | Arrays | [Code & Doc](./Arrays/56_merge_intervals) |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | 🟡 Medium | Linked List | [Code & Doc](./Linked%20List/61_rotate_list) |
+| 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | Arrays | [Code & Doc](./Arrays/66_plus_one) |
 | 73 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/) | 🟡 Medium | Arrays | [Code & Doc](./Arrays/73_set_matrix_zeroes) |
 | 74 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | 🟡 Medium | Binary Search | [Code & Doc](./Binary%20Search/74_search_a_2d_matrix) |
 | 75 | [Sort Colors](https://leetcode.com/problems/sort-colors/) | 🟡 Medium | Arrays | [Code & Doc](./Arrays/75_sort_colors) |
@@ -123,6 +124,7 @@
 | 237 | [Delete Node in a Linked List](https://leetcode.com/problems/delete-node-in-a-linked-list/) | 🟡 Medium | Linked List | [Code & Doc](./Linked%20List/237_delete_node_in_a_linked_list) |
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii/) | 🟡 Medium | Binary Search | [Code & Doc](./Binary%20Search/240_search_a_2d_matrix_ii) |
 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | 🟢 Easy | String | [Code & Doc](./String/242_valid_anagram) |
+| 260 | [Single Number III](https://leetcode.com/problems/single-number-iii/) | 🟡 Medium | Arrays | [Code & Doc](./Arrays/260_single_number_iii) |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number/) | 🟢 Easy | Bit Manipulation | [Code & Doc](./Bit%20Manipulation/268_missing_number) |
 | 282 | [Expression Add Operators](https://leetcode.com/problems/expression-add-operators/) | 🔴 Hard | Backtracking | [Code & Doc](./Backtracking/282_expression_add_operators) |
 | 283 | Move Zeroes | 🟢 Easy | Arrays | [Code & Doc](./Arrays/283_move_zeroes) |
@@ -171,6 +173,7 @@
 | 1207 | Unique Number of Occurances | 🟢 Easy | HashMaps | [Code & Doc](./HashMaps/1207_unique_number_of_occurances) |
 | 1283 | [Find the Smallest Divisor Given a Threshold](https://leetcode.com/problems/find-the-smallest-divisor-given-a-threshold/) | 🟡 Medium | Binary Search | [Code & Doc](./Binary%20Search/1283_find_the_smallest_divisor_given_a_threshold) |
 | 1482 | [Minimum Number of Days to Make m Bouquets](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) | 🟡 Medium | Binary Search | [Code & Doc](./Binary%20Search/1482_minimum_number_of_days_to_make_m_bouquets) |
+| 1486 | [XOR Operation in an Array](https://leetcode.com/problems/xor-operation-in-an-array/) | 🟢 Easy | Math | [Code & Doc](./Math/1486_xor_operation_in_an_array) |
 | 1539 | [Kth Missing Positive Number](https://leetcode.com/problems/kth-missing-positive-number/) | 🟢 Easy | Binary Search | [Code & Doc](./Binary%20Search/1539_kth_missing_positive_number) |
 | 1614 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses/) | 🟢 Easy | String | [Code & Doc](./String/1614_maximum_nesting_depth_of_the_parentheses) |
 | 1669 | [Merge In Between Linked Lists](https://leetcode.com/problems/merge-in-between-linked-lists/) | 🟡 Medium | Linked List | [Code & Doc](./Linked%20List/1669_merge_in_between_linked_lists) |

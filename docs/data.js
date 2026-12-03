@@ -1,16 +1,16 @@
 const dsaData = {
-  "total": 159,
+  "total": 162,
   "difficulty": {
-    "Easy": 60,
-    "Medium": 90,
+    "Easy": 62,
+    "Medium": 91,
     "Hard": 9,
     "Unknown": 0
   },
   "categories": {
     "Arrays": {
-      "Total": 34,
-      "Easy": 15,
-      "Medium": 18,
+      "Total": 36,
+      "Easy": 16,
+      "Medium": 19,
       "Hard": 1,
       "Unknown": 0
     },
@@ -43,8 +43,8 @@ const dsaData = {
       "Unknown": 0
     },
     "Math": {
-      "Total": 1,
-      "Easy": 1,
+      "Total": 2,
+      "Easy": 2,
       "Medium": 0,
       "Hard": 0,
       "Unknown": 0
@@ -100,9 +100,9 @@ const dsaData = {
     }
   },
   "topic_stats": {
-    "Array": 64,
+    "Array": 66,
     "Linked List": 36,
-    "Math": 20,
+    "Math": 22,
     "Recursion": 13,
     "Hash Table": 39,
     "String": 31,
@@ -125,7 +125,7 @@ const dsaData = {
     "Dancing Links": 1,
     "Simulation": 5,
     "Quicksort": 1,
-    "Bit Manipulation": 12,
+    "Bit Manipulation": 14,
     "Depth-First Search": 7,
     "Tree": 5,
     "Breadth-First Search": 4,
@@ -647,7 +647,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-07-18",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\49_Group_anagrams",
       "rel_folder": "HashMaps/49_Group_anagrams",
       "encoded_folder": "HashMaps/49_Group_anagrams"
@@ -743,6 +743,21 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Linked List\\61_rotate_list",
       "rel_folder": "Linked List/61_rotate_list",
       "encoded_folder": "Linked%20List/61_rotate_list"
+    },
+    {
+      "num": "66",
+      "title": "Plus One",
+      "link": "https://leetcode.com/problems/plus-one/",
+      "difficulty": "Easy",
+      "category": "Arrays",
+      "topics": [
+        "Array",
+        "Math"
+      ],
+      "date": "2026-11-11",
+      "folder_path": "D:\\projects\\dsa\\Arrays\\66_plus_one",
+      "rel_folder": "Arrays/66_plus_one",
+      "encoded_folder": "Arrays/66_plus_one"
     },
     {
       "num": "73",
@@ -1278,7 +1293,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-08-05",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\Arrays\\189_rotate_array",
       "rel_folder": "Arrays/189_rotate_array",
       "encoded_folder": "Arrays/189_rotate_array"
@@ -1486,6 +1501,21 @@ const dsaData = {
       "encoded_folder": "String/242_valid_anagram"
     },
     {
+      "num": "260",
+      "title": "Single Number III",
+      "link": "https://leetcode.com/problems/single-number-iii/",
+      "difficulty": "Medium",
+      "category": "Arrays",
+      "topics": [
+        "Array",
+        "Bit Manipulation"
+      ],
+      "date": "2026-11-10",
+      "folder_path": "D:\\projects\\dsa\\Arrays\\260_single_number_iii",
+      "rel_folder": "Arrays/260_single_number_iii",
+      "encoded_folder": "Arrays/260_single_number_iii"
+    },
+    {
       "num": "268",
       "title": "Missing Number",
       "link": "https://leetcode.com/problems/missing-number/",
@@ -1529,7 +1559,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-08-05",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\Arrays\\283_move_zeroes",
       "rel_folder": "Arrays/283_move_zeroes",
       "encoded_folder": "Arrays/283_move_zeroes"
@@ -1618,7 +1648,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-07-19",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\349_intersection_of_two_arrays",
       "rel_folder": "HashMaps/349_intersection_of_two_arrays",
       "encoded_folder": "HashMaps/349_intersection_of_two_arrays"
@@ -1837,7 +1867,7 @@ const dsaData = {
         "Math",
         "Prefix Sum"
       ],
-      "date": "2026-07-22",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\523_continuous_subarray_sum",
       "rel_folder": "HashMaps/523_continuous_subarray_sum",
       "encoded_folder": "HashMaps/523_continuous_subarray_sum"
@@ -1897,7 +1927,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-07-24",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\560_subarray_sum_equals_k",
       "rel_folder": "HashMaps/560_subarray_sum_equals_k",
       "encoded_folder": "HashMaps/560_subarray_sum_equals_k"
@@ -2088,7 +2118,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-07-19",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\1002_find_common_characters",
       "rel_folder": "HashMaps/1002_find_common_characters",
       "encoded_folder": "HashMaps/1002_find_common_characters"
@@ -2233,6 +2263,21 @@ const dsaData = {
       "encoded_folder": "Binary%20Search/1482_minimum_number_of_days_to_make_m_bouquets"
     },
     {
+      "num": "1486",
+      "title": "XOR Operation in an Array",
+      "link": "https://leetcode.com/problems/xor-operation-in-an-array/",
+      "difficulty": "Easy",
+      "category": "Math",
+      "topics": [
+        "Math",
+        "Bit Manipulation"
+      ],
+      "date": "2026-11-07",
+      "folder_path": "D:\\projects\\dsa\\Math\\1486_xor_operation_in_an_array",
+      "rel_folder": "Math/1486_xor_operation_in_an_array",
+      "encoded_folder": "Math/1486_xor_operation_in_an_array"
+    },
+    {
       "num": "1539",
       "title": "Kth Missing Positive Number",
       "link": "https://leetcode.com/problems/kth-missing-positive-number/",
@@ -2301,7 +2346,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-08-03",
+      "date": "2026-12-03",
       "folder_path": "D:\\projects\\dsa\\Arrays\\1752_check_if_array_is_sorted_and_rotated",
       "rel_folder": "Arrays/1752_check_if_array_is_sorted_and_rotated",
       "encoded_folder": "Arrays/1752_check_if_array_is_sorted_and_rotated"
