@@ -647,7 +647,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\49_Group_anagrams",
       "rel_folder": "HashMaps/49_Group_anagrams",
       "encoded_folder": "HashMaps/49_Group_anagrams"
@@ -1293,7 +1293,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\Arrays\\189_rotate_array",
       "rel_folder": "Arrays/189_rotate_array",
       "encoded_folder": "Arrays/189_rotate_array"
@@ -1559,7 +1559,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\Arrays\\283_move_zeroes",
       "rel_folder": "Arrays/283_move_zeroes",
       "encoded_folder": "Arrays/283_move_zeroes"
@@ -1648,7 +1648,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\349_intersection_of_two_arrays",
       "rel_folder": "HashMaps/349_intersection_of_two_arrays",
       "encoded_folder": "HashMaps/349_intersection_of_two_arrays"
@@ -1867,7 +1867,7 @@ const dsaData = {
         "Math",
         "Prefix Sum"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\523_continuous_subarray_sum",
       "rel_folder": "HashMaps/523_continuous_subarray_sum",
       "encoded_folder": "HashMaps/523_continuous_subarray_sum"
@@ -1927,7 +1927,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\560_subarray_sum_equals_k",
       "rel_folder": "HashMaps/560_subarray_sum_equals_k",
       "encoded_folder": "HashMaps/560_subarray_sum_equals_k"
@@ -2118,7 +2118,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\1002_find_common_characters",
       "rel_folder": "HashMaps/1002_find_common_characters",
       "encoded_folder": "HashMaps/1002_find_common_characters"
@@ -2227,7 +2227,7 @@ const dsaData = {
       "topics": [
         "Hash Table"
       ],
-      "date": "2026-07-19",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\HashMaps\\1207_unique_number_of_occurances",
       "rel_folder": "HashMaps/1207_unique_number_of_occurances",
       "encoded_folder": "HashMaps/1207_unique_number_of_occurances"
@@ -2346,7 +2346,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-12-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\Arrays\\1752_check_if_array_is_sorted_and_rotated",
       "rel_folder": "Arrays/1752_check_if_array_is_sorted_and_rotated",
       "encoded_folder": "Arrays/1752_check_if_array_is_sorted_and_rotated"
@@ -2438,7 +2438,7 @@ const dsaData = {
       "topics": [
         "Array"
       ],
-      "date": "2026-08-03",
+      "date": "2026-08-05",
       "folder_path": "D:\\projects\\dsa\\Arrays\\2124_check_if_all_A's_appears_before_all_B's",
       "rel_folder": "Arrays/2124_check_if_all_A's_appears_before_all_B's",
       "encoded_folder": "Arrays/2124_check_if_all_A%27s_appears_before_all_B%27s"
