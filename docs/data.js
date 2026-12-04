@@ -1,8 +1,8 @@
 const dsaData = {
-  "total": 163,
+  "total": 164,
   "difficulty": {
     "Easy": 62,
-    "Medium": 92,
+    "Medium": 93,
     "Hard": 9,
     "Unknown": 0
   },
@@ -78,9 +78,9 @@ const dsaData = {
       "Unknown": 0
     },
     "Bit Manipulation": {
-      "Total": 11,
+      "Total": 12,
       "Easy": 9,
-      "Medium": 2,
+      "Medium": 3,
       "Hard": 0,
       "Unknown": 0
     },
@@ -125,7 +125,7 @@ const dsaData = {
     "Dancing Links": 1,
     "Simulation": 5,
     "Quicksort": 1,
-    "Bit Manipulation": 15,
+    "Bit Manipulation": 16,
     "Depth-First Search": 7,
     "Tree": 5,
     "Breadth-First Search": 4,
@@ -1327,6 +1327,20 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Bit Manipulation\\191_number_of_1_bits",
       "rel_folder": "Bit Manipulation/191_number_of_1_bits",
       "encoded_folder": "Bit%20Manipulation/191_number_of_1_bits"
+    },
+    {
+      "num": "201",
+      "title": "Bitwise AND of Numbers Range",
+      "link": "https://leetcode.com/problems/bitwise-and-of-numbers-range/",
+      "difficulty": "Medium",
+      "category": "Bit Manipulation",
+      "topics": [
+        "Bit Manipulation"
+      ],
+      "date": "2026-12-04",
+      "folder_path": "D:\\projects\\dsa\\Bit Manipulation\\201_bitwise_and_of_numbers_range",
+      "rel_folder": "Bit Manipulation/201_bitwise_and_of_numbers_range",
+      "encoded_folder": "Bit%20Manipulation/201_bitwise_and_of_numbers_range"
     },
     {
       "num": "202",

@@ -3,11 +3,11 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 163
+**Total Problems Solved:** 164
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (38.0%): `████████░░░░░░░░░░░░` (62)
-- 🟡 **Medium** (56.4%): `███████████░░░░░░░░░` (92)
+- 🟢 **Easy** (37.8%): `████████░░░░░░░░░░░░` (62)
+- 🟡 **Medium** (56.7%): `███████████░░░░░░░░░` (93)
 - 🔴 **Hard** (5.5%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
@@ -20,7 +20,7 @@
 | **Binary Search** | 15 | 1 | 11 | 3 |
 | **Backtracking** | 13 | 0 | 10 | 3 |
 | **String** | 12 | 6 | 6 | 0 |
-| **Bit Manipulation** | 11 | 9 | 2 | 0 |
+| **Bit Manipulation** | 12 | 9 | 3 | 0 |
 | **Other** | 7 | 5 | 2 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
@@ -113,6 +113,7 @@
 | 189 | Rotate  Array | 🟡 Medium | Arrays | 2026-08-05 | [Code & Doc](./Arrays/189_rotate_array) |
 | 190 | [Reverse Bits](https://leetcode.com/problems/reverse-bits/) | 🟢 Easy | Bit Manipulation | 2026-11-02 | [Code & Doc](./Bit%20Manipulation/190_reverse_bits) |
 | 191 | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/) | 🟢 Easy | Bit Manipulation | 2026-10-31 | [Code & Doc](./Bit%20Manipulation/191_number_of_1_bits) |
+| 201 | [Bitwise AND of Numbers Range](https://leetcode.com/problems/bitwise-and-of-numbers-range/) | 🟡 Medium | Bit Manipulation | 2026-12-04 | [Code & Doc](./Bit%20Manipulation/201_bitwise_and_of_numbers_range) |
 | 202 | Happy Number | 🟢 Easy | HashMaps | 2026-07-19 | [Code & Doc](./HashMaps/202_happy_number) |
 | 203 | [Remove Linked List Elements](https://leetcode.com/problems/remove-linked-list-elements/) | 🟢 Easy | Linked List | 2026-10-14 | [Code & Doc](./Linked%20List/203_remove_linked_list_elements) |
 | 205 | [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) | 🟢 Easy | HashMaps | 2026-07-16 | [Code & Doc](./HashMaps/205_isomorphic_strings) |
