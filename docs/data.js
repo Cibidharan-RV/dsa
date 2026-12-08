@@ -1,8 +1,8 @@
 const dsaData = {
-  "total": 164,
+  "total": 165,
   "difficulty": {
     "Easy": 62,
-    "Medium": 93,
+    "Medium": 94,
     "Hard": 9,
     "Unknown": 0
   },
@@ -70,17 +70,17 @@ const dsaData = {
       "Hard": 0,
       "Unknown": 0
     },
+    "Bit Manipulation": {
+      "Total": 13,
+      "Easy": 9,
+      "Medium": 4,
+      "Hard": 0,
+      "Unknown": 0
+    },
     "Binary Tree": {
       "Total": 5,
       "Easy": 5,
       "Medium": 0,
-      "Hard": 0,
-      "Unknown": 0
-    },
-    "Bit Manipulation": {
-      "Total": 12,
-      "Easy": 9,
-      "Medium": 3,
       "Hard": 0,
       "Unknown": 0
     },
@@ -102,7 +102,7 @@ const dsaData = {
   "topic_stats": {
     "Array": 66,
     "Linked List": 36,
-    "Math": 23,
+    "Math": 24,
     "Recursion": 13,
     "Hash Table": 39,
     "String": 31,
@@ -114,7 +114,7 @@ const dsaData = {
     "Manacher": 1,
     "Trie": 1,
     "Sorting": 10,
-    "Backtracking": 14,
+    "Backtracking": 15,
     "Bracket Sequences": 3,
     "String Matching": 2,
     "Z Algorithm": 1,
@@ -125,7 +125,7 @@ const dsaData = {
     "Dancing Links": 1,
     "Simulation": 5,
     "Quicksort": 1,
-    "Bit Manipulation": 16,
+    "Bit Manipulation": 17,
     "Depth-First Search": 7,
     "Tree": 5,
     "Breadth-First Search": 4,
@@ -927,6 +927,22 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Arrays\\88_merge_sorted_array",
       "rel_folder": "Arrays/88_merge_sorted_array",
       "encoded_folder": "Arrays/88_merge_sorted_array"
+    },
+    {
+      "num": "89",
+      "title": "Gray Code",
+      "link": "https://leetcode.com/problems/gray-code/",
+      "difficulty": "Medium",
+      "category": "Bit Manipulation",
+      "topics": [
+        "Math",
+        "Backtracking",
+        "Bit Manipulation"
+      ],
+      "date": "2026-12-08",
+      "folder_path": "D:\\projects\\dsa\\Bit Manipulation\\89_gray_code",
+      "rel_folder": "Bit Manipulation/89_gray_code",
+      "encoded_folder": "Bit%20Manipulation/89_gray_code"
     },
     {
       "num": "90",

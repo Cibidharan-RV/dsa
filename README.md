@@ -3,11 +3,11 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 164
+**Total Problems Solved:** 165
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (37.8%): `████████░░░░░░░░░░░░` (62)
-- 🟡 **Medium** (56.7%): `███████████░░░░░░░░░` (93)
+- 🟢 **Easy** (37.6%): `████████░░░░░░░░░░░░` (62)
+- 🟡 **Medium** (57.0%): `███████████░░░░░░░░░` (94)
 - 🔴 **Hard** (5.5%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
@@ -19,8 +19,8 @@
 | **HashMaps** | 22 | 9 | 12 | 1 |
 | **Binary Search** | 15 | 1 | 11 | 3 |
 | **Backtracking** | 13 | 0 | 10 | 3 |
+| **Bit Manipulation** | 13 | 9 | 4 | 0 |
 | **String** | 12 | 6 | 6 | 0 |
-| **Bit Manipulation** | 12 | 9 | 3 | 0 |
 | **Other** | 7 | 5 | 2 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
@@ -87,6 +87,7 @@
 | 83 | [Remove Duplicates from Sorted List](https://leetcode.com/problems/remove-duplicates-from-sorted-list/) | 🟢 Easy | Linked List | 2026-10-16 | [Code & Doc](./Linked%20List/83_remove_duplicates_from_sorted_list) |
 | 86 | [Partition List](https://leetcode.com/problems/partition-list/) | 🟡 Medium | Linked List | 2026-10-16 | [Code & Doc](./Linked%20List/86_partition_list) |
 | 88 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | 🟢 Easy | Arrays | 2026-08-21 | [Code & Doc](./Arrays/88_merge_sorted_array) |
+| 89 | [Gray Code](https://leetcode.com/problems/gray-code/) | 🟡 Medium | Bit Manipulation | 2026-12-08 | [Code & Doc](./Bit%20Manipulation/89_gray_code) |
 | 90 | [Subsets II](https://leetcode.com/problems/subsets-ii/) | 🟡 Medium | Backtracking | 2026-10-04 | [Code & Doc](./Backtracking/90_subsets_ii) |
 | 92 | [Reverse Linked List II](https://leetcode.com/problems/reverse-linked-list-ii/) | 🟡 Medium | Linked List | 2026-10-11 | [Code & Doc](./Linked%20List/92_reverse_linked_list_ii) |
 | 100 | [Same Tree](https://leetcode.com/problems/same-tree/) | 🟢 Easy | Binary Tree | 2026-09-26 | [Code & Doc](./Binary%20Tree/100_same_tree) |
