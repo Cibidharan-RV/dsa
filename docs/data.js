@@ -1,7 +1,7 @@
 const dsaData = {
-  "total": 165,
+  "total": 166,
   "difficulty": {
-    "Easy": 62,
+    "Easy": 63,
     "Medium": 94,
     "Hard": 9,
     "Unknown": 0
@@ -97,10 +97,17 @@ const dsaData = {
       "Medium": 1,
       "Hard": 0,
       "Unknown": 0
+    },
+    "Greedy": {
+      "Total": 1,
+      "Easy": 1,
+      "Medium": 0,
+      "Hard": 0,
+      "Unknown": 0
     }
   },
   "topic_stats": {
-    "Array": 66,
+    "Array": 67,
     "Linked List": 36,
     "Math": 24,
     "Recursion": 13,
@@ -109,11 +116,11 @@ const dsaData = {
     "Sliding Window": 2,
     "Binary Search": 22,
     "Divide and Conquer": 5,
-    "Two Pointers": 23,
+    "Two Pointers": 24,
     "Dynamic Programming": 9,
     "Manacher": 1,
     "Trie": 1,
-    "Sorting": 10,
+    "Sorting": 11,
     "Backtracking": 15,
     "Bracket Sequences": 3,
     "String Matching": 2,
@@ -124,7 +131,7 @@ const dsaData = {
     "Algorithm X": 2,
     "Dancing Links": 1,
     "Simulation": 5,
-    "Quicksort": 1,
+    "Quicksort": 2,
     "Bit Manipulation": 17,
     "Depth-First Search": 7,
     "Tree": 5,
@@ -135,7 +142,7 @@ const dsaData = {
     "Counting": 6,
     "Boyer\u2013Moore Majority Vote Algorithm": 1,
     "Queue": 1,
-    "Greedy": 3,
+    "Greedy": 4,
     "Prefix Sum": 3,
     "Doubly-Linked List": 1,
     "Heap (Priority Queue)": 2,
@@ -1832,6 +1839,24 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\String\\451_sort_characters_by_frequency",
       "rel_folder": "String/451_sort_characters_by_frequency",
       "encoded_folder": "String/451_sort_characters_by_frequency"
+    },
+    {
+      "num": "455",
+      "title": "Assign Cookies",
+      "link": "https://leetcode.com/problems/assign-cookies/",
+      "difficulty": "Easy",
+      "category": "Greedy",
+      "topics": [
+        "Array",
+        "Two Pointers",
+        "Greedy",
+        "Sorting",
+        "Quicksort"
+      ],
+      "date": "2026-12-14",
+      "folder_path": "D:\\projects\\dsa\\Greedy\\455_assign_cookies",
+      "rel_folder": "Greedy/455_assign_cookies",
+      "encoded_folder": "Greedy/455_assign_cookies"
     },
     {
       "num": "461",

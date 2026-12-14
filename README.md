@@ -3,12 +3,12 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 165
+**Total Problems Solved:** 166
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (37.6%): `████████░░░░░░░░░░░░` (62)
-- 🟡 **Medium** (57.0%): `███████████░░░░░░░░░` (94)
-- 🔴 **Hard** (5.5%): `█░░░░░░░░░░░░░░░░░░░` (9)
+- 🟢 **Easy** (38.0%): `████████░░░░░░░░░░░░` (63)
+- 🟡 **Medium** (56.6%): `███████████░░░░░░░░░` (94)
+- 🔴 **Hard** (5.4%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
 
@@ -27,6 +27,7 @@
 | **Math** | 2 | 2 | 0 | 0 |
 | **Two Pointers** | 1 | 1 | 0 | 0 |
 | **Doubly-Linked List** | 1 | 0 | 1 | 0 |
+| **Greedy** | 1 | 1 | 0 | 0 |
 
 <!-- STATS:END -->
 
@@ -145,6 +146,7 @@
 | 445 | [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | 🟡 Medium | Linked List | 2026-10-18 | [Code & Doc](./Linked%20List/445_add_two_numbers_ii) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | 🟡 Medium | HashMaps | 2026-07-17 | [Code & Doc](./HashMaps/451_sort_characters_by_frequency) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | 🟡 Medium | String | 2026-09-13 | [Code & Doc](./String/451_sort_characters_by_frequency) |
+| 455 | [Assign Cookies](https://leetcode.com/problems/assign-cookies/) | 🟢 Easy | Greedy | 2026-12-14 | [Code & Doc](./Greedy/455_assign_cookies) |
 | 461 | [Hamming Distance](https://leetcode.com/problems/hamming-distance/) | 🟢 Easy | Bit Manipulation | 2026-11-01 | [Code & Doc](./Bit%20Manipulation/461_hamming_distance) |
 | 485 | Max Consecutive Ones | 🟢 Easy | Arrays | 2026-08-05 | [Code & Doc](./Arrays/485_max_consecutive_ones) |
 | 493 | [Reverse Pairs](https://leetcode.com/problems/reverse-pairs/) | 🔴 Hard | Arrays | 2026-08-25 | [Code & Doc](./Arrays/493_reverse_pairs) |
