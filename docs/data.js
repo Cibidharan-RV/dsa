@@ -1,7 +1,7 @@
 const dsaData = {
-  "total": 166,
+  "total": 167,
   "difficulty": {
-    "Easy": 63,
+    "Easy": 64,
     "Medium": 94,
     "Hard": 9,
     "Unknown": 0
@@ -99,15 +99,15 @@ const dsaData = {
       "Unknown": 0
     },
     "Greedy": {
-      "Total": 1,
-      "Easy": 1,
+      "Total": 2,
+      "Easy": 2,
       "Medium": 0,
       "Hard": 0,
       "Unknown": 0
     }
   },
   "topic_stats": {
-    "Array": 67,
+    "Array": 68,
     "Linked List": 36,
     "Math": 24,
     "Recursion": 13,
@@ -142,7 +142,7 @@ const dsaData = {
     "Counting": 6,
     "Boyer\u2013Moore Majority Vote Algorithm": 1,
     "Queue": 1,
-    "Greedy": 4,
+    "Greedy": 5,
     "Prefix Sum": 3,
     "Doubly-Linked List": 1,
     "Heap (Priority Queue)": 2,
@@ -2106,6 +2106,21 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Linked List\\817_linked_list_components",
       "rel_folder": "Linked List/817_linked_list_components",
       "encoded_folder": "Linked%20List/817_linked_list_components"
+    },
+    {
+      "num": "860",
+      "title": "Lemonade Change",
+      "link": "https://leetcode.com/problems/lemonade-change/",
+      "difficulty": "Easy",
+      "category": "Greedy",
+      "topics": [
+        "Array",
+        "Greedy"
+      ],
+      "date": "2026-12-15",
+      "folder_path": "D:\\projects\\dsa\\Greedy\\860_lemonade_change",
+      "rel_folder": "Greedy/860_lemonade_change",
+      "encoded_folder": "Greedy/860_lemonade_change"
     },
     {
       "num": "875",
