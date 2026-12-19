@@ -1,8 +1,8 @@
 const dsaData = {
-  "total": 168,
+  "total": 169,
   "difficulty": {
     "Easy": 64,
-    "Medium": 95,
+    "Medium": 96,
     "Hard": 9,
     "Unknown": 0
   },
@@ -71,9 +71,9 @@ const dsaData = {
       "Unknown": 0
     },
     "Greedy": {
-      "Total": 3,
+      "Total": 4,
       "Easy": 2,
-      "Medium": 1,
+      "Medium": 2,
       "Hard": 0,
       "Unknown": 0
     },
@@ -107,7 +107,7 @@ const dsaData = {
     }
   },
   "topic_stats": {
-    "Array": 69,
+    "Array": 70,
     "Linked List": 36,
     "Math": 24,
     "Recursion": 13,
@@ -117,7 +117,7 @@ const dsaData = {
     "Binary Search": 22,
     "Divide and Conquer": 5,
     "Two Pointers": 24,
-    "Dynamic Programming": 10,
+    "Dynamic Programming": 11,
     "Manacher": 1,
     "Trie": 1,
     "Sorting": 11,
@@ -130,8 +130,8 @@ const dsaData = {
     "Matrix": 9,
     "Algorithm X": 2,
     "Dancing Links": 1,
+    "Greedy": 7,
     "Simulation": 5,
-    "Greedy": 6,
     "Quicksort": 2,
     "Bit Manipulation": 17,
     "Depth-First Search": 7,
@@ -613,6 +613,22 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Backtracking\\40_combination_sum_ii",
       "rel_folder": "Backtracking/40_combination_sum_ii",
       "encoded_folder": "Backtracking/40_combination_sum_ii"
+    },
+    {
+      "num": "45",
+      "title": "Jump Game II",
+      "link": "https://leetcode.com/problems/jump-game-ii/",
+      "difficulty": "Medium",
+      "category": "Greedy",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "date": "2026-12-19",
+      "folder_path": "D:\\projects\\dsa\\Greedy\\45_jump_game_ii",
+      "rel_folder": "Greedy/45_jump_game_ii",
+      "encoded_folder": "Greedy/45_jump_game_ii"
     },
     {
       "num": "46",

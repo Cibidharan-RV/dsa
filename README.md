@@ -3,12 +3,12 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 168
+**Total Problems Solved:** 169
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (38.1%): `████████░░░░░░░░░░░░` (64)
-- 🟡 **Medium** (56.5%): `███████████░░░░░░░░░` (95)
-- 🔴 **Hard** (5.4%): `█░░░░░░░░░░░░░░░░░░░` (9)
+- 🟢 **Easy** (37.9%): `████████░░░░░░░░░░░░` (64)
+- 🟡 **Medium** (56.8%): `███████████░░░░░░░░░` (96)
+- 🔴 **Hard** (5.3%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
 
@@ -24,7 +24,7 @@
 | **Other** | 7 | 5 | 2 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
-| **Greedy** | 3 | 2 | 1 | 0 |
+| **Greedy** | 4 | 2 | 2 | 0 |
 | **Math** | 2 | 2 | 0 | 0 |
 | **Two Pointers** | 1 | 1 | 0 | 0 |
 | **Doubly-Linked List** | 1 | 0 | 1 | 0 |
@@ -67,6 +67,7 @@
 | 37 | [Sudoku Solver](https://leetcode.com/problems/sudoku-solver/) | 🔴 Hard | Backtracking | 2026-10-06 | [Code & Doc](./Backtracking/37_sudoku_solver) |
 | 39 | [Combination Sum](https://leetcode.com/problems/combination-sum/) | 🟡 Medium | Backtracking | 2026-09-30 | [Code & Doc](./Backtracking/39_combination_sum) |
 | 40 | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) | 🟡 Medium | Backtracking | 2026-10-03 | [Code & Doc](./Backtracking/40_combination_sum_ii) |
+| 45 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/) | 🟡 Medium | Greedy | 2026-12-19 | [Code & Doc](./Greedy/45_jump_game_ii) |
 | 46 | [Permutations](https://leetcode.com/problems/permutations/) | 🟡 Medium | Backtracking | 2026-09-29 | [Code & Doc](./Backtracking/46_permutations) |
 | 48 | [Rotate Image](https://leetcode.com/problems/rotate-image/) | 🟡 Medium | Arrays | 2026-08-16 | [Code & Doc](./Arrays/48_rotate_image) |
 | 49 | Group Anagrams | 🟡 Medium | HashMaps | 2026-08-05 | [Code & Doc](./HashMaps/49_Group_anagrams) |
