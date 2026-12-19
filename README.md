@@ -3,11 +3,11 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 167
+**Total Problems Solved:** 168
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (38.3%): `████████░░░░░░░░░░░░` (64)
-- 🟡 **Medium** (56.3%): `███████████░░░░░░░░░` (94)
+- 🟢 **Easy** (38.1%): `████████░░░░░░░░░░░░` (64)
+- 🟡 **Medium** (56.5%): `███████████░░░░░░░░░` (95)
 - 🔴 **Hard** (5.4%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
@@ -24,8 +24,8 @@
 | **Other** | 7 | 5 | 2 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
+| **Greedy** | 3 | 2 | 1 | 0 |
 | **Math** | 2 | 2 | 0 | 0 |
-| **Greedy** | 2 | 2 | 0 | 0 |
 | **Two Pointers** | 1 | 1 | 0 | 0 |
 | **Doubly-Linked List** | 1 | 0 | 1 | 0 |
 
@@ -74,6 +74,7 @@
 | 51 | [N-Queens](https://leetcode.com/problems/n-queens/) | 🔴 Hard | Backtracking | 2026-10-05 | [Code & Doc](./Backtracking/51_n_queens) |
 | 53 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | 🟡 Medium | Arrays | 2026-08-11 | [Code & Doc](./Arrays/53_maximum_subarray) |
 | 54 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/) | 🟡 Medium | Arrays | 2026-08-16 | [Code & Doc](./Arrays/54_spiral_matrix) |
+| 55 | [Jump Game](https://leetcode.com/problems/jump-game/) | 🟡 Medium | Greedy | 2026-12-16 | [Code & Doc](./Greedy/55_jump_game) |
 | 56 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/) | 🟡 Medium | Arrays | 2026-08-20 | [Code & Doc](./Arrays/56_merge_intervals) |
 | 61 | [Rotate List](https://leetcode.com/problems/rotate-list/) | 🟡 Medium | Linked List | 2026-09-19 | [Code & Doc](./Linked%20List/61_rotate_list) |
 | 66 | [Plus One](https://leetcode.com/problems/plus-one/) | 🟢 Easy | Arrays | 2026-11-11 | [Code & Doc](./Arrays/66_plus_one) |

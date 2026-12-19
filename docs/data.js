@@ -1,8 +1,8 @@
 const dsaData = {
-  "total": 167,
+  "total": 168,
   "difficulty": {
     "Easy": 64,
-    "Medium": 94,
+    "Medium": 95,
     "Hard": 9,
     "Unknown": 0
   },
@@ -70,6 +70,13 @@ const dsaData = {
       "Hard": 0,
       "Unknown": 0
     },
+    "Greedy": {
+      "Total": 3,
+      "Easy": 2,
+      "Medium": 1,
+      "Hard": 0,
+      "Unknown": 0
+    },
     "Bit Manipulation": {
       "Total": 13,
       "Easy": 9,
@@ -97,17 +104,10 @@ const dsaData = {
       "Medium": 1,
       "Hard": 0,
       "Unknown": 0
-    },
-    "Greedy": {
-      "Total": 2,
-      "Easy": 2,
-      "Medium": 0,
-      "Hard": 0,
-      "Unknown": 0
     }
   },
   "topic_stats": {
-    "Array": 68,
+    "Array": 69,
     "Linked List": 36,
     "Math": 24,
     "Recursion": 13,
@@ -117,7 +117,7 @@ const dsaData = {
     "Binary Search": 22,
     "Divide and Conquer": 5,
     "Two Pointers": 24,
-    "Dynamic Programming": 9,
+    "Dynamic Programming": 10,
     "Manacher": 1,
     "Trie": 1,
     "Sorting": 11,
@@ -131,6 +131,7 @@ const dsaData = {
     "Algorithm X": 2,
     "Dancing Links": 1,
     "Simulation": 5,
+    "Greedy": 6,
     "Quicksort": 2,
     "Bit Manipulation": 17,
     "Depth-First Search": 7,
@@ -142,7 +143,6 @@ const dsaData = {
     "Counting": 6,
     "Boyer\u2013Moore Majority Vote Algorithm": 1,
     "Queue": 1,
-    "Greedy": 5,
     "Prefix Sum": 3,
     "Doubly-Linked List": 1,
     "Heap (Priority Queue)": 2,
@@ -719,6 +719,22 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Arrays\\54_spiral_matrix",
       "rel_folder": "Arrays/54_spiral_matrix",
       "encoded_folder": "Arrays/54_spiral_matrix"
+    },
+    {
+      "num": "55",
+      "title": "Jump Game",
+      "link": "https://leetcode.com/problems/jump-game/",
+      "difficulty": "Medium",
+      "category": "Greedy",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy"
+      ],
+      "date": "2026-12-16",
+      "folder_path": "D:\\projects\\dsa\\Greedy\\55_jump_game",
+      "rel_folder": "Greedy/55_jump_game",
+      "encoded_folder": "Greedy/55_jump_game"
     },
     {
       "num": "56",
