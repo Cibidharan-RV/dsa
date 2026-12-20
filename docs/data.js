@@ -1,8 +1,8 @@
 const dsaData = {
-  "total": 169,
+  "total": 170,
   "difficulty": {
     "Easy": 64,
-    "Medium": 96,
+    "Medium": 97,
     "Hard": 9,
     "Unknown": 0
   },
@@ -71,9 +71,9 @@ const dsaData = {
       "Unknown": 0
     },
     "Greedy": {
-      "Total": 4,
+      "Total": 5,
       "Easy": 2,
-      "Medium": 2,
+      "Medium": 3,
       "Hard": 0,
       "Unknown": 0
     },
@@ -107,7 +107,7 @@ const dsaData = {
     }
   },
   "topic_stats": {
-    "Array": 70,
+    "Array": 71,
     "Linked List": 36,
     "Math": 24,
     "Recursion": 13,
@@ -117,10 +117,10 @@ const dsaData = {
     "Binary Search": 22,
     "Divide and Conquer": 5,
     "Two Pointers": 24,
-    "Dynamic Programming": 11,
+    "Dynamic Programming": 12,
     "Manacher": 1,
     "Trie": 1,
-    "Sorting": 11,
+    "Sorting": 12,
     "Backtracking": 15,
     "Bracket Sequences": 3,
     "String Matching": 2,
@@ -130,7 +130,7 @@ const dsaData = {
     "Matrix": 9,
     "Algorithm X": 2,
     "Dancing Links": 1,
-    "Greedy": 7,
+    "Greedy": 8,
     "Simulation": 5,
     "Quicksort": 2,
     "Bit Manipulation": 17,
@@ -1817,6 +1817,23 @@ const dsaData = {
       "folder_path": "D:\\projects\\dsa\\Doubly-Linked List\\430_flatten_a_multilevel_doubly_linked_list",
       "rel_folder": "Doubly-Linked List/430_flatten_a_multilevel_doubly_linked_list",
       "encoded_folder": "Doubly-Linked%20List/430_flatten_a_multilevel_doubly_linked_list"
+    },
+    {
+      "num": "435",
+      "title": "Non-overlapping Intervals",
+      "link": "https://leetcode.com/problems/non-overlapping-intervals/",
+      "difficulty": "Medium",
+      "category": "Greedy",
+      "topics": [
+        "Array",
+        "Dynamic Programming",
+        "Greedy",
+        "Sorting"
+      ],
+      "date": "2026-12-20",
+      "folder_path": "D:\\projects\\dsa\\Greedy\\435_non_overlapping_intervals",
+      "rel_folder": "Greedy/435_non_overlapping_intervals",
+      "encoded_folder": "Greedy/435_non_overlapping_intervals"
     },
     {
       "num": "445",

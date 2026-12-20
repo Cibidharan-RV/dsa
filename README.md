@@ -3,11 +3,11 @@
 ## 📊 Statistics
 
 <!-- STATS:START -->
-**Total Problems Solved:** 169
+**Total Problems Solved:** 170
 
 ### Difficulty Breakdown
-- 🟢 **Easy** (37.9%): `████████░░░░░░░░░░░░` (64)
-- 🟡 **Medium** (56.8%): `███████████░░░░░░░░░` (96)
+- 🟢 **Easy** (37.6%): `████████░░░░░░░░░░░░` (64)
+- 🟡 **Medium** (57.1%): `███████████░░░░░░░░░` (97)
 - 🔴 **Hard** (5.3%): `█░░░░░░░░░░░░░░░░░░░` (9)
 
 ### Topic Breakdown
@@ -22,9 +22,9 @@
 | **Bit Manipulation** | 13 | 9 | 4 | 0 |
 | **String** | 12 | 6 | 6 | 0 |
 | **Other** | 7 | 5 | 2 | 0 |
+| **Greedy** | 5 | 2 | 3 | 0 |
 | **Binary Tree** | 5 | 5 | 0 | 0 |
 | **Recursion** | 4 | 1 | 3 | 0 |
-| **Greedy** | 4 | 2 | 2 | 0 |
 | **Math** | 2 | 2 | 0 | 0 |
 | **Two Pointers** | 1 | 1 | 0 | 0 |
 | **Doubly-Linked List** | 1 | 0 | 1 | 0 |
@@ -145,6 +145,7 @@
 | 410 | [Split Array Largest Sum](https://leetcode.com/problems/split-array-largest-sum/) | 🔴 Hard | Binary Search | 2026-09-07 | [Code & Doc](./Binary%20Search/410_split_array_largest_sum) |
 | 410-A | [Allocate Minimum Number Of Pages](https://www.geeksforgeeks.org/problems/allocate-minimum-number-of-pages0937/1) | 🟡 Medium | Binary Search | 2026-09-08 | [Code & Doc](./Binary%20Search/410-A_allocate_minimum_number_of_pages) |
 | 430 | [Flatten a Multilevel Doubly Linked List](https://leetcode.com/problems/flatten-a-multilevel-doubly-linked-list/) | 🟡 Medium | Doubly-Linked List | 2026-10-08 | [Code & Doc](./Doubly-Linked%20List/430_flatten_a_multilevel_doubly_linked_list) |
+| 435 | [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/) | 🟡 Medium | Greedy | 2026-12-20 | [Code & Doc](./Greedy/435_non_overlapping_intervals) |
 | 445 | [Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/) | 🟡 Medium | Linked List | 2026-10-18 | [Code & Doc](./Linked%20List/445_add_two_numbers_ii) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | 🟡 Medium | HashMaps | 2026-07-17 | [Code & Doc](./HashMaps/451_sort_characters_by_frequency) |
 | 451 | [Sort Characters By Frequency](https://leetcode.com/problems/sort-characters-by-frequency/) | 🟡 Medium | String | 2026-09-13 | [Code & Doc](./String/451_sort_characters_by_frequency) |
